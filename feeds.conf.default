@@ -7,3 +7,9 @@ src-git video https://github.com/openwrt/video.git
 #src-git targets https://github.com/openwrt/targets.git
 #src-git oldpackages http://git.openwrt.org/packages.git
 #src-link custom /usr/src/openwrt/custom-feed
+# 添加 PassWall 源
+sed -i '$a src-git passwall https://github.com/xiaorouji/openwrt-passwall' feeds.conf.default
+sed -i '$a src-git passwall_luci https://github.com/xiaorouji/openwrt-passwall-luci' feeds.conf.default
+
+# 添加 Lucky 源（Lucky 官方仓库或常用 feed 均可）
+sed -i '$a src-git lucky https://github.com/gdy666/luci-app-lucky' feeds.conf.default
